@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+ac60151d-d7a8-478e-9577-0e77a9624f46;Consignment 1;Open;9342.00;EUR;2026-10-17;Sample Consignment number 1 in the Logistics domain
+aa510e64-dc51-46df-ac47-c930e84e977d;Consignment 2;Submitted;2371.00;EUR;2026-10-16;Sample Consignment number 2 in the Logistics domain
+adfda1af-4035-4d46-9481-0067103bbe95;Consignment 3;Approved;4523.00;EUR;2026-07-29;Sample Consignment number 3 in the Logistics domain
+a51adbc5-478c-47c0-b835-fd757db39297;Consignment 4;Closed;6965.00;EUR;2026-10-06;Sample Consignment number 4 in the Logistics domain
+a2d4a3e1-7327-495d-b126-139f51200582;Consignment 5;Open;8662.00;EUR;2026-10-30;Sample Consignment number 5 in the Logistics domain
+819e0b24-4051-4b1c-950d-fa5bd651599c;Consignment 6;Submitted;9901.00;EUR;2026-08-23;Sample Consignment number 6 in the Logistics domain
+aa925635-c74d-4c50-bf7a-3e6fe6a05999;Consignment 7;Approved;3800.00;EUR;2026-11-03;Sample Consignment number 7 in the Logistics domain
+bae69233-93a3-433e-8cc4-be7521072f43;Consignment 8;Closed;398.00;EUR;2026-09-09;Sample Consignment number 8 in the Logistics domain

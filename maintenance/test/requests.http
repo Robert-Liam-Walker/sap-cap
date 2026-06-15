@@ -1,0 +1,11 @@
+### List all WorkItems
+GET http://localhost:4004/maintenance/WorkItems
+
+### Only open WorkItems
+GET http://localhost:4004/maintenance/OpenWorkItems
+
+### Create a WorkItem
+POST http://localhost:4004/maintenance/WorkItems
+Content-Type: application/json
+
+{ "title": "New WorkItem", "amount": 1234.50, "currency_code": "EUR" }

@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+82c02d8c-43ec-41bc-b2a0-74becd581258;Subscription 1;Open;6658.00;EUR;2026-07-11;Sample Subscription number 1 in the Subscriptions domain
+f5706a43-80fc-48fb-8515-d1cd62535d9a;Subscription 2;Submitted;5145.00;EUR;2026-10-08;Sample Subscription number 2 in the Subscriptions domain
+5aeb6d40-ab1e-4b05-b38d-040a06f1cb46;Subscription 3;Approved;1472.00;EUR;2026-09-24;Sample Subscription number 3 in the Subscriptions domain
+50d616c5-40e0-4bf8-9617-0ebc86c5e077;Subscription 4;Closed;5290.00;EUR;2026-07-20;Sample Subscription number 4 in the Subscriptions domain
+6fd55c86-1ba0-48c3-a83e-564f5f8b21d8;Subscription 5;Open;4238.00;EUR;2026-10-29;Sample Subscription number 5 in the Subscriptions domain
+f9cf1d67-b35c-4446-beb7-4fd43fd07213;Subscription 6;Submitted;7450.00;EUR;2026-06-18;Sample Subscription number 6 in the Subscriptions domain
+afca2ed9-ccd6-4705-856e-adfa1a959adf;Subscription 7;Approved;5327.00;EUR;2026-07-22;Sample Subscription number 7 in the Subscriptions domain
+b1da662b-71d7-4c78-ba3d-65cda6a61aaf;Subscription 8;Closed;6592.00;EUR;2026-09-14;Sample Subscription number 8 in the Subscriptions domain

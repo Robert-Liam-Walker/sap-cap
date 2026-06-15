@@ -1,0 +1,11 @@
+### List all SalesOrders
+GET http://localhost:4004/sales/SalesOrders
+
+### Only open SalesOrders
+GET http://localhost:4004/sales/OpenSalesOrders
+
+### Create a SalesOrder
+POST http://localhost:4004/sales/SalesOrders
+Content-Type: application/json
+
+{ "title": "New SalesOrder", "amount": 1234.50, "currency_code": "EUR" }

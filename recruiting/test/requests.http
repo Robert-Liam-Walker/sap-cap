@@ -1,0 +1,11 @@
+### List all Candidates
+GET http://localhost:4004/recruiting/Candidates
+
+### Only open Candidates
+GET http://localhost:4004/recruiting/OpenCandidates
+
+### Create a Candidate
+POST http://localhost:4004/recruiting/Candidates
+Content-Type: application/json
+
+{ "title": "New Candidate", "amount": 1234.50, "currency_code": "EUR" }

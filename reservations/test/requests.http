@@ -1,0 +1,11 @@
+### List all Reservations
+GET http://localhost:4004/reservations/Reservations
+
+### Only open Reservations
+GET http://localhost:4004/reservations/OpenReservations
+
+### Create a Reservation
+POST http://localhost:4004/reservations/Reservations
+Content-Type: application/json
+
+{ "title": "New Reservation", "amount": 1234.50, "currency_code": "EUR" }

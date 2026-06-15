@@ -1,0 +1,11 @@
+### List all Requisitions
+GET http://localhost:4004/procurement/Requisitions
+
+### Only open Requisitions
+GET http://localhost:4004/procurement/OpenRequisitions
+
+### Create a Requisition
+POST http://localhost:4004/procurement/Requisitions
+Content-Type: application/json
+
+{ "title": "New Requisition", "amount": 1234.50, "currency_code": "EUR" }

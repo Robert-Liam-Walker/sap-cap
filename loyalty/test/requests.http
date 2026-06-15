@@ -1,0 +1,11 @@
+### List all Members
+GET http://localhost:4004/loyalty/Members
+
+### Only open Members
+GET http://localhost:4004/loyalty/OpenMembers
+
+### Create a Member
+POST http://localhost:4004/loyalty/Members
+Content-Type: application/json
+
+{ "title": "New Member", "amount": 1234.50, "currency_code": "EUR" }

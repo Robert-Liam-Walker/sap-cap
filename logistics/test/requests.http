@@ -1,0 +1,11 @@
+### List all Consignments
+GET http://localhost:4004/logistics/Consignments
+
+### Only open Consignments
+GET http://localhost:4004/logistics/OpenConsignments
+
+### Create a Consignment
+POST http://localhost:4004/logistics/Consignments
+Content-Type: application/json
+
+{ "title": "New Consignment", "amount": 1234.50, "currency_code": "EUR" }

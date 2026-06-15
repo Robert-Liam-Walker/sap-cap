@@ -1,0 +1,11 @@
+### List all Articles
+GET http://localhost:4004/catalog/Articles
+
+### Only open Articles
+GET http://localhost:4004/catalog/OpenArticles
+
+### Create a Article
+POST http://localhost:4004/catalog/Articles
+Content-Type: application/json
+
+{ "title": "New Article", "amount": 1234.50, "currency_code": "EUR" }

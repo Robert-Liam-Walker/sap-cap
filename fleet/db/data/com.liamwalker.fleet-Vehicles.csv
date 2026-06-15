@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+8330bc7b-e654-4c31-a4ee-78e3dd5e20d2;Vehicle 1;Open;8169.00;EUR;2026-08-12;Sample Vehicle number 1 in the Fleet domain
+1abc70da-201d-40da-8182-1ce67b9abd90;Vehicle 2;Submitted;2981.00;EUR;2026-10-24;Sample Vehicle number 2 in the Fleet domain
+b38d006f-ae69-4075-a553-c1682d462ceb;Vehicle 3;Approved;3160.00;EUR;2026-08-28;Sample Vehicle number 3 in the Fleet domain
+a5a00e90-d0d8-47d9-94d4-9942c064d58d;Vehicle 4;Closed;9702.00;EUR;2026-11-24;Sample Vehicle number 4 in the Fleet domain
+65039903-99ec-46fd-a3f0-42d08358cbd4;Vehicle 5;Open;9773.00;EUR;2026-11-20;Sample Vehicle number 5 in the Fleet domain
+446df58a-56d8-46e8-92ae-e20040438c33;Vehicle 6;Submitted;7219.00;EUR;2026-10-14;Sample Vehicle number 6 in the Fleet domain
+7bf7b441-c37a-4801-9d62-223eab0b40b7;Vehicle 7;Approved;1090.00;EUR;2026-11-21;Sample Vehicle number 7 in the Fleet domain
+2c9b9a7e-c456-4494-8d11-db49e600219d;Vehicle 8;Closed;5033.00;EUR;2026-08-04;Sample Vehicle number 8 in the Fleet domain

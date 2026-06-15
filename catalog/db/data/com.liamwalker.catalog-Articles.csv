@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+f7b3d36c-9381-4592-a0da-d835efeb376a;Article 1;Open;9767.00;EUR;2026-12-08;Sample Article number 1 in the Catalog domain
+142958db-ddad-49cb-91eb-2079a483e01a;Article 2;Submitted;7673.00;EUR;2026-11-29;Sample Article number 2 in the Catalog domain
+2e867406-4921-4159-8e13-e36df90e3f09;Article 3;Approved;6498.00;EUR;2026-06-28;Sample Article number 3 in the Catalog domain
+e1b95096-10d1-4fb5-88f6-f0f81e736431;Article 4;Closed;9282.00;EUR;2026-09-14;Sample Article number 4 in the Catalog domain
+429c4048-966a-41ba-bc8d-a616b1abe503;Article 5;Open;741.00;EUR;2026-12-08;Sample Article number 5 in the Catalog domain
+4c7a0e8d-1f73-44a1-8c81-c08d9c3c2253;Article 6;Submitted;3468.00;EUR;2026-09-07;Sample Article number 6 in the Catalog domain
+9ac48e61-e2c7-4def-9830-b5809fa5bd70;Article 7;Approved;5583.00;EUR;2026-09-19;Sample Article number 7 in the Catalog domain
+f52bcce5-37d0-4b6f-a452-b93f9a05346f;Article 8;Closed;4944.00;EUR;2026-10-14;Sample Article number 8 in the Catalog domain

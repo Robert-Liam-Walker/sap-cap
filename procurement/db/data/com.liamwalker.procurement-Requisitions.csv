@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+14d003ee-9f82-409f-910e-251d31fbee2a;Requisition 1;Open;2513.00;EUR;2026-07-09;Sample Requisition number 1 in the Procurement domain
+7184ef7b-8b95-40f5-aae1-51a9b542780c;Requisition 2;Submitted;6352.00;EUR;2026-12-03;Sample Requisition number 2 in the Procurement domain
+897ea65c-eab8-4765-9716-9e6d8180141e;Requisition 3;Approved;2291.00;EUR;2026-09-13;Sample Requisition number 3 in the Procurement domain
+ddd39b05-a13b-48fd-a306-0acd401ea940;Requisition 4;Closed;3780.00;EUR;2026-08-03;Sample Requisition number 4 in the Procurement domain
+32ddf0c3-6abe-4763-ad69-69f55f2466b2;Requisition 5;Open;2201.00;EUR;2026-08-08;Sample Requisition number 5 in the Procurement domain
+a092b397-de96-4378-8884-96bec1ac36eb;Requisition 6;Submitted;5985.00;EUR;2026-09-09;Sample Requisition number 6 in the Procurement domain
+827921b7-407e-4cb6-b1fd-c7f3dec4b88f;Requisition 7;Approved;6493.00;EUR;2026-08-09;Sample Requisition number 7 in the Procurement domain
+a4fc8f39-6b0b-49f5-9d5d-9e196fdb91bc;Requisition 8;Closed;3678.00;EUR;2026-11-08;Sample Requisition number 8 in the Procurement domain

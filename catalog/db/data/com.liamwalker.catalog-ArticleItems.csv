@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+d553bc89-f6bd-4c36-992c-91a3dbd92aa7;f7b3d36c-9381-4592-a0da-d835efeb376a;1;Item 1 of Article 1;9;212.00
+77b07a0c-b0a1-4161-bf19-b2aad8b03a36;f7b3d36c-9381-4592-a0da-d835efeb376a;2;Item 2 of Article 1;1;413.00
+1c596cbb-ee52-4ddd-9781-6e354ef8a32f;142958db-ddad-49cb-91eb-2079a483e01a;1;Item 1 of Article 2;7;401.00
+aab57eca-4a39-4e93-aa09-3d1cea62a5b3;142958db-ddad-49cb-91eb-2079a483e01a;2;Item 2 of Article 2;3;69.00
+b327c755-90af-4ae4-98bb-c0a8c8396e12;2e867406-4921-4159-8e13-e36df90e3f09;1;Item 1 of Article 3;5;18.00
+884d1e10-bdee-4d6d-8446-971b00c8fb76;2e867406-4921-4159-8e13-e36df90e3f09;2;Item 2 of Article 3;8;469.00
+d6db29d2-baff-4640-852d-5110869da04b;e1b95096-10d1-4fb5-88f6-f0f81e736431;1;Item 1 of Article 4;6;265.00
+6c293c0e-b315-4f19-a524-65b7d831757a;e1b95096-10d1-4fb5-88f6-f0f81e736431;2;Item 2 of Article 4;4;333.00
+4f87835c-55f5-4ccb-a94e-c7667c33b993;429c4048-966a-41ba-bc8d-a616b1abe503;1;Item 1 of Article 5;7;230.00
+7d64842d-d3a5-42e9-851b-72c3f6238c9e;429c4048-966a-41ba-bc8d-a616b1abe503;2;Item 2 of Article 5;2;433.00
+b3c0e7ed-e802-47cb-bd7a-dfd7cf531eff;4c7a0e8d-1f73-44a1-8c81-c08d9c3c2253;1;Item 1 of Article 6;9;137.00
+317eedec-9c89-40a0-837c-5e1267514530;4c7a0e8d-1f73-44a1-8c81-c08d9c3c2253;2;Item 2 of Article 6;3;246.00
+a7bf5bb4-fd8a-408f-81ca-b35924c62b11;9ac48e61-e2c7-4def-9830-b5809fa5bd70;1;Item 1 of Article 7;8;375.00
+fdc6637c-b31d-43f6-ba57-c72b4f4afa26;9ac48e61-e2c7-4def-9830-b5809fa5bd70;2;Item 2 of Article 7;9;57.00
+5303c8df-7757-40e4-94db-960cd0015e70;f52bcce5-37d0-4b6f-a452-b93f9a05346f;1;Item 1 of Article 8;3;422.00
+27b1b26e-c1d2-4d34-8186-a7eb01137b98;f52bcce5-37d0-4b6f-a452-b93f9a05346f;2;Item 2 of Article 8;5;84.00

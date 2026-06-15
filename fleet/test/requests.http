@@ -1,0 +1,11 @@
+### List all Vehicles
+GET http://localhost:4004/fleet/Vehicles
+
+### Only open Vehicles
+GET http://localhost:4004/fleet/OpenVehicles
+
+### Create a Vehicle
+POST http://localhost:4004/fleet/Vehicles
+Content-Type: application/json
+
+{ "title": "New Vehicle", "amount": 1234.50, "currency_code": "EUR" }

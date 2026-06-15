@@ -1,0 +1,11 @@
+### List all Subscriptions
+GET http://localhost:4004/subscriptions/Subscriptions
+
+### Only open Subscriptions
+GET http://localhost:4004/subscriptions/OpenSubscriptions
+
+### Create a Subscription
+POST http://localhost:4004/subscriptions/Subscriptions
+Content-Type: application/json
+
+{ "title": "New Subscription", "amount": 1234.50, "currency_code": "EUR" }

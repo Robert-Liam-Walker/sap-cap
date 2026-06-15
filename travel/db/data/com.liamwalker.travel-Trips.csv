@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+0579c57a-f0e2-4d3a-a451-16a332cabb15;Trip 1;Open;2054.00;EUR;2026-09-27;Sample Trip number 1 in the Travel domain
+86132803-5d1d-44fb-afad-d81d51997d32;Trip 2;Submitted;7409.00;EUR;2026-08-07;Sample Trip number 2 in the Travel domain
+3a7c9552-0f3a-4818-bc26-0543952242ce;Trip 3;Approved;3161.00;EUR;2026-11-18;Sample Trip number 3 in the Travel domain
+84c51750-8f5c-4538-92d8-35bdae6f4e2a;Trip 4;Closed;8691.00;EUR;2026-10-04;Sample Trip number 4 in the Travel domain
+2eaf11b5-e9f8-4e65-b7fa-0a901e0919cc;Trip 5;Open;9489.00;EUR;2026-10-16;Sample Trip number 5 in the Travel domain
+d99bc1d7-2beb-4e36-bb52-75661d383d23;Trip 6;Submitted;4203.00;EUR;2026-07-22;Sample Trip number 6 in the Travel domain
+22954f46-8442-4599-97a1-0de0cdabe860;Trip 7;Approved;4186.00;EUR;2026-10-30;Sample Trip number 7 in the Travel domain
+6d493a47-fc30-4207-a879-b950a6fd4ed0;Trip 8;Closed;9948.00;EUR;2026-10-03;Sample Trip number 8 in the Travel domain

@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+e3983ee5-baed-4c8d-a457-abeff710bab0;WorkItem 1;Open;7144.00;EUR;2026-07-11;Sample WorkItem number 1 in the Maintenance domain
+e9222277-f90a-4c65-afa8-643782bc7a16;WorkItem 2;Submitted;3215.00;EUR;2026-12-03;Sample WorkItem number 2 in the Maintenance domain
+af25afa2-2fa6-4430-8941-1df7eaa00d64;WorkItem 3;Approved;935.00;EUR;2026-08-30;Sample WorkItem number 3 in the Maintenance domain
+12d71400-059d-4dd5-96af-031a4fa9c9fe;WorkItem 4;Closed;4352.00;EUR;2026-07-06;Sample WorkItem number 4 in the Maintenance domain
+2214e0c4-d237-43a1-90b3-b93734468b57;WorkItem 5;Open;4267.00;EUR;2026-09-05;Sample WorkItem number 5 in the Maintenance domain
+b1d94ac2-1f31-4103-a291-f0c7f7a9ef06;WorkItem 6;Submitted;1232.00;EUR;2026-06-20;Sample WorkItem number 6 in the Maintenance domain
+d4aa1f20-021a-487e-b022-b452f5c7529f;WorkItem 7;Approved;7224.00;EUR;2026-10-02;Sample WorkItem number 7 in the Maintenance domain
+cade3d42-40da-4e66-8009-9459d09ca3f8;WorkItem 8;Closed;8909.00;EUR;2026-09-07;Sample WorkItem number 8 in the Maintenance domain

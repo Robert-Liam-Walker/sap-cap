@@ -1,0 +1,11 @@
+### List all Incidents
+GET http://localhost:4004/incidents/Incidents
+
+### Only open Incidents
+GET http://localhost:4004/incidents/OpenIncidents
+
+### Create a Incident
+POST http://localhost:4004/incidents/Incidents
+Content-Type: application/json
+
+{ "title": "New Incident", "amount": 1234.50, "currency_code": "EUR" }

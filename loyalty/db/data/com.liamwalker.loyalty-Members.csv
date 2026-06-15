@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+bfbc6843-32c7-45a2-9f42-c625b2ef9b87;Member 1;Open;6111.00;EUR;2026-07-23;Sample Member number 1 in the Loyalty domain
+3c7a7336-565e-4082-8d67-5d54b933b122;Member 2;Submitted;1338.00;EUR;2026-08-11;Sample Member number 2 in the Loyalty domain
+555e41b2-11e4-43db-bc9d-e0dd41a207f5;Member 3;Approved;5104.00;EUR;2026-08-15;Sample Member number 3 in the Loyalty domain
+f200c54e-79cf-42e8-89ae-4abdaaa815af;Member 4;Closed;3655.00;EUR;2026-12-08;Sample Member number 4 in the Loyalty domain
+c3e15df1-7bb0-4f3d-bba7-c7162274a51e;Member 5;Open;1014.00;EUR;2026-08-27;Sample Member number 5 in the Loyalty domain
+5742637f-e90e-4059-9fb3-c105da06eecb;Member 6;Submitted;6165.00;EUR;2026-06-23;Sample Member number 6 in the Loyalty domain
+9954e07a-c7c7-4977-94d6-64c7c6c8980d;Member 7;Approved;1380.00;EUR;2026-12-06;Sample Member number 7 in the Loyalty domain
+8749c99f-ecfb-4f89-9eb6-81fcd26224b5;Member 8;Closed;3268.00;EUR;2026-09-01;Sample Member number 8 in the Loyalty domain

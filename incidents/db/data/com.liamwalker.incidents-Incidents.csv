@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+0c5c3aef-8ddd-442a-ba97-28ca5f5ddab6;Incident 1;Open;7776.00;EUR;2026-10-31;Sample Incident number 1 in the Incidents domain
+5f0f6b64-aabf-40f7-b5de-8a2ff1b625c9;Incident 2;Submitted;5877.00;EUR;2026-10-07;Sample Incident number 2 in the Incidents domain
+ec30a9be-68c3-4e93-a838-6ec8d1dedef0;Incident 3;Approved;8300.00;EUR;2026-08-11;Sample Incident number 3 in the Incidents domain
+858ee2b0-8ef6-41d7-b88d-747006522b18;Incident 4;Closed;2084.00;EUR;2026-09-02;Sample Incident number 4 in the Incidents domain
+5a10c66e-5d09-4040-a519-8a699e8a9746;Incident 5;Open;9547.00;EUR;2026-09-13;Sample Incident number 5 in the Incidents domain
+e773d662-e1e7-48da-aa41-347d116d633e;Incident 6;Submitted;7238.00;EUR;2026-12-14;Sample Incident number 6 in the Incidents domain
+c0c811c9-e57f-44ff-8c64-49834920638a;Incident 7;Approved;583.00;EUR;2026-08-03;Sample Incident number 7 in the Incidents domain
+4a24f2c4-39d0-4f0a-acc1-21588c9fe20e;Incident 8;Closed;8863.00;EUR;2026-10-29;Sample Incident number 8 in the Incidents domain

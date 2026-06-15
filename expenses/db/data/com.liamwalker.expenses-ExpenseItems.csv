@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+f6a66110-1e21-4817-941d-9c93f1c803c9;ca70ca3c-5b98-4a42-9e02-eed02db33266;1;Item 1 of Expense 1;8;284.00
+12aa52d5-e12e-44a3-8978-4dda19b8a6f9;ca70ca3c-5b98-4a42-9e02-eed02db33266;2;Item 2 of Expense 1;5;350.00
+72d3b550-3365-470f-8d2e-1d90e54480d3;24d81f83-2161-44b8-8cdb-94a80dcb0e95;1;Item 1 of Expense 2;5;348.00
+f3dd4e3b-7e91-4b39-b07c-e96ee20f280e;24d81f83-2161-44b8-8cdb-94a80dcb0e95;2;Item 2 of Expense 2;9;95.00
+61548ae2-9dec-47ee-a0a9-5c961f2499ac;0c515528-7915-43e0-a999-c303ebd5086e;1;Item 1 of Expense 3;7;280.00
+eaa8bdcc-0500-499b-acea-8ee2c7e887c3;0c515528-7915-43e0-a999-c303ebd5086e;2;Item 2 of Expense 3;5;157.00
+df3c3884-8d7d-4b61-be0f-41628d195bfe;bc1dd0ea-38e7-4135-a300-274c61c30112;1;Item 1 of Expense 4;6;154.00
+c04a07e6-1ab7-4483-b7b9-a27cbb3aabdc;bc1dd0ea-38e7-4135-a300-274c61c30112;2;Item 2 of Expense 4;8;274.00
+03f2108c-2de6-4c79-85f6-b9047cd94fa3;809f3cef-93dc-407e-bc48-85e9b553af76;1;Item 1 of Expense 5;3;66.00
+d64bacaf-4505-4bdf-b2a4-f294546f30c5;809f3cef-93dc-407e-bc48-85e9b553af76;2;Item 2 of Expense 5;8;427.00
+a58b4368-1958-4d63-be87-cec1b70803ea;4e39cde0-4c0c-4e69-a119-06125652d99f;1;Item 1 of Expense 6;1;40.00
+3478d8c8-3a8f-47df-94fd-aa37b23c4acf;4e39cde0-4c0c-4e69-a119-06125652d99f;2;Item 2 of Expense 6;6;288.00
+b9e38187-fa31-4e19-ae71-68ec8d31fb08;bbcecaf7-8ea2-4c9d-87c3-b45093f3f766;1;Item 1 of Expense 7;4;271.00
+3ccfae42-bd71-4297-b3f9-f1e43df20625;bbcecaf7-8ea2-4c9d-87c3-b45093f3f766;2;Item 2 of Expense 7;9;100.00
+16b04e00-5033-444f-b86c-a2c463f7a322;934f0951-1ff7-41a4-bd5d-1ef9f3eec0d3;1;Item 1 of Expense 8;4;187.00
+ccf4c022-2fc1-4530-88bd-dd418a37357c;934f0951-1ff7-41a4-bd5d-1ef9f3eec0d3;2;Item 2 of Expense 8;9;296.00

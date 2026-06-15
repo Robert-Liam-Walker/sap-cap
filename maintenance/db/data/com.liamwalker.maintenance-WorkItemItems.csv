@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+1fea2a2d-e4a0-420b-bc13-99a9aa4afa7d;e3983ee5-baed-4c8d-a457-abeff710bab0;1;Item 1 of WorkItem 1;5;494.00
+b235a147-3ae1-47a5-9b14-e7077a06038d;e3983ee5-baed-4c8d-a457-abeff710bab0;2;Item 2 of WorkItem 1;5;276.00
+35e82c0e-a01f-47c3-a93e-b9f27a15d5f8;e9222277-f90a-4c65-afa8-643782bc7a16;1;Item 1 of WorkItem 2;8;418.00
+6cfcddd1-2a16-4d2a-aea9-a421841b604b;e9222277-f90a-4c65-afa8-643782bc7a16;2;Item 2 of WorkItem 2;2;323.00
+8a83f542-f4e9-4e25-afb1-ff2e5529a9c7;af25afa2-2fa6-4430-8941-1df7eaa00d64;1;Item 1 of WorkItem 3;4;329.00
+f9f00e8d-b317-481a-86b5-bc9b0250db66;af25afa2-2fa6-4430-8941-1df7eaa00d64;2;Item 2 of WorkItem 3;1;264.00
+3e4db767-709f-4a2a-896f-d51031d9c4a9;12d71400-059d-4dd5-96af-031a4fa9c9fe;1;Item 1 of WorkItem 4;7;408.00
+0ea585bb-703f-477f-87a4-d2e96ce62726;12d71400-059d-4dd5-96af-031a4fa9c9fe;2;Item 2 of WorkItem 4;1;218.00
+638983b0-76fb-4a06-aabe-adfbf93b3c77;2214e0c4-d237-43a1-90b3-b93734468b57;1;Item 1 of WorkItem 5;9;274.00
+11b9f84d-5bc1-4130-92cb-bce19632dfaa;2214e0c4-d237-43a1-90b3-b93734468b57;2;Item 2 of WorkItem 5;6;487.00
+163f9e82-5efd-4633-8283-b7fc1703652f;b1d94ac2-1f31-4103-a291-f0c7f7a9ef06;1;Item 1 of WorkItem 6;9;297.00
+2e396a66-e9d6-4d9e-b6f9-0c3c146af17d;b1d94ac2-1f31-4103-a291-f0c7f7a9ef06;2;Item 2 of WorkItem 6;4;238.00
+0a43ce34-4050-4deb-b201-2dfd1a57be9b;d4aa1f20-021a-487e-b022-b452f5c7529f;1;Item 1 of WorkItem 7;8;202.00
+4d60f781-eb5b-4c4f-a733-ab2780b71f91;d4aa1f20-021a-487e-b022-b452f5c7529f;2;Item 2 of WorkItem 7;8;169.00
+e72d14a3-c3cc-4ab1-9396-6d52513ea3c5;cade3d42-40da-4e66-8009-9459d09ca3f8;1;Item 1 of WorkItem 8;6;434.00
+06419eac-51ef-4b22-8c0a-6da946971f56;cade3d42-40da-4e66-8009-9459d09ca3f8;2;Item 2 of WorkItem 8;5;304.00

@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+03e3e0a5-8aff-4065-a272-d2c836ac95b2;25032b89-319e-4919-bf3e-4cf8ea29114c;1;Item 1 of Candidate 1;4;460.00
+5ad566e8-fc5c-4ee2-af2c-1b67c0047f22;25032b89-319e-4919-bf3e-4cf8ea29114c;2;Item 2 of Candidate 1;3;262.00
+d3c52004-6b08-4a77-983a-a8300bcd80d1;9a55c14d-c48d-4ada-bc93-e2a9aa1df092;1;Item 1 of Candidate 2;7;259.00
+bfe92d19-9893-408a-80fc-ec48ef88c00d;9a55c14d-c48d-4ada-bc93-e2a9aa1df092;2;Item 2 of Candidate 2;7;394.00
+fec12f73-463b-4b04-ab61-4f260bc3a7df;72423fd3-b0e4-4856-9a5e-8254a55bcfd9;1;Item 1 of Candidate 3;1;55.00
+a18ff3f0-c70e-41ec-a754-09e4f7642833;72423fd3-b0e4-4856-9a5e-8254a55bcfd9;2;Item 2 of Candidate 3;1;297.00
+ade90d98-d80f-4ebc-8a39-55bb1c953ea2;afb56cf6-6b53-4c8b-8cb3-e13ae3664dc5;1;Item 1 of Candidate 4;3;78.00
+e0b8e79b-ec21-4020-9365-9430a73ca158;afb56cf6-6b53-4c8b-8cb3-e13ae3664dc5;2;Item 2 of Candidate 4;2;75.00
+d7b8a22c-b53a-4fe9-9231-b78adc7e6cda;8cee8158-8b23-41c5-86a4-ba968798c98f;1;Item 1 of Candidate 5;1;37.00
+35f777c4-7b62-446e-b16a-b2e3d8ba8ee5;8cee8158-8b23-41c5-86a4-ba968798c98f;2;Item 2 of Candidate 5;3;204.00
+fe920e89-736b-4f48-ba1d-1887b199abc3;46b3c6ae-ed2e-4066-b3e8-b20a13713679;1;Item 1 of Candidate 6;4;366.00
+b4321ba4-10d1-4538-819e-cb333cd7380f;46b3c6ae-ed2e-4066-b3e8-b20a13713679;2;Item 2 of Candidate 6;5;272.00
+d16bad77-4cd7-461c-ae16-e6ba2a9bc081;912c49d9-305d-4ff1-947f-d2892ad489a7;1;Item 1 of Candidate 7;8;493.00
+d44f95bb-afbe-4dd4-bf17-4699dfd97375;912c49d9-305d-4ff1-947f-d2892ad489a7;2;Item 2 of Candidate 7;7;394.00
+15dc22fe-18ae-4652-9948-75ebfd9d0c26;3e00568a-d35c-463e-a172-7d748e0dbdb2;1;Item 1 of Candidate 8;9;472.00
+27f47e84-21b7-4262-9a32-b6fd7c34682d;3e00568a-d35c-463e-a172-7d748e0dbdb2;2;Item 2 of Candidate 8;4;328.00

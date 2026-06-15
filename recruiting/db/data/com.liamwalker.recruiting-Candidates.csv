@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+25032b89-319e-4919-bf3e-4cf8ea29114c;Candidate 1;Open;6574.00;EUR;2026-12-23;Sample Candidate number 1 in the Recruiting domain
+9a55c14d-c48d-4ada-bc93-e2a9aa1df092;Candidate 2;Submitted;1658.00;EUR;2026-06-26;Sample Candidate number 2 in the Recruiting domain
+72423fd3-b0e4-4856-9a5e-8254a55bcfd9;Candidate 3;Approved;4314.00;EUR;2026-06-29;Sample Candidate number 3 in the Recruiting domain
+afb56cf6-6b53-4c8b-8cb3-e13ae3664dc5;Candidate 4;Closed;3914.00;EUR;2026-12-21;Sample Candidate number 4 in the Recruiting domain
+8cee8158-8b23-41c5-86a4-ba968798c98f;Candidate 5;Open;8853.00;EUR;2026-10-15;Sample Candidate number 5 in the Recruiting domain
+46b3c6ae-ed2e-4066-b3e8-b20a13713679;Candidate 6;Submitted;4738.00;EUR;2026-11-12;Sample Candidate number 6 in the Recruiting domain
+912c49d9-305d-4ff1-947f-d2892ad489a7;Candidate 7;Approved;9615.00;EUR;2026-12-26;Sample Candidate number 7 in the Recruiting domain
+3e00568a-d35c-463e-a172-7d748e0dbdb2;Candidate 8;Closed;1233.00;EUR;2026-12-05;Sample Candidate number 8 in the Recruiting domain

@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+ca70ca3c-5b98-4a42-9e02-eed02db33266;Expense 1;Open;923.00;EUR;2026-11-22;Sample Expense number 1 in the Expenses domain
+24d81f83-2161-44b8-8cdb-94a80dcb0e95;Expense 2;Submitted;8944.00;EUR;2026-08-20;Sample Expense number 2 in the Expenses domain
+0c515528-7915-43e0-a999-c303ebd5086e;Expense 3;Approved;3484.00;EUR;2026-06-30;Sample Expense number 3 in the Expenses domain
+bc1dd0ea-38e7-4135-a300-274c61c30112;Expense 4;Closed;9017.00;EUR;2026-06-23;Sample Expense number 4 in the Expenses domain
+809f3cef-93dc-407e-bc48-85e9b553af76;Expense 5;Open;6480.00;EUR;2026-10-05;Sample Expense number 5 in the Expenses domain
+4e39cde0-4c0c-4e69-a119-06125652d99f;Expense 6;Submitted;2719.00;EUR;2026-11-26;Sample Expense number 6 in the Expenses domain
+bbcecaf7-8ea2-4c9d-87c3-b45093f3f766;Expense 7;Approved;8985.00;EUR;2026-09-25;Sample Expense number 7 in the Expenses domain
+934f0951-1ff7-41a4-bd5d-1ef9f3eec0d3;Expense 8;Closed;9678.00;EUR;2026-08-02;Sample Expense number 8 in the Expenses domain

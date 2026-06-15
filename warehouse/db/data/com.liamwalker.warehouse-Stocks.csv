@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+f5039357-84b8-4107-859e-817c0531e26e;Stock 1;Open;1792.00;EUR;2026-07-21;Sample Stock number 1 in the Warehouse domain
+cbb3b431-e461-42d2-aeb1-73833d558298;Stock 2;Submitted;2994.00;EUR;2026-11-25;Sample Stock number 2 in the Warehouse domain
+9c92a58b-fb50-431e-a9a6-57ae11958f10;Stock 3;Approved;3777.00;EUR;2026-09-23;Sample Stock number 3 in the Warehouse domain
+3f02a6ec-44dd-47e6-ad60-7337b61a039b;Stock 4;Closed;9837.00;EUR;2026-12-21;Sample Stock number 4 in the Warehouse domain
+73b81381-cd74-4f9f-bb47-9348cda91c28;Stock 5;Open;6737.00;EUR;2026-08-19;Sample Stock number 5 in the Warehouse domain
+cbcb6d68-1d1e-4c9e-bfc1-3be82add1c48;Stock 6;Submitted;9278.00;EUR;2026-11-12;Sample Stock number 6 in the Warehouse domain
+61134a21-7ab8-4949-82cf-99249c4623b6;Stock 7;Approved;1139.00;EUR;2026-10-09;Sample Stock number 7 in the Warehouse domain
+16413d0d-200f-41b1-830a-c3104a3e81cc;Stock 8;Closed;954.00;EUR;2026-10-26;Sample Stock number 8 in the Warehouse domain

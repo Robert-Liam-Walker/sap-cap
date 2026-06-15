@@ -1,0 +1,11 @@
+### List all Trips
+GET http://localhost:4004/travel/Trips
+
+### Only open Trips
+GET http://localhost:4004/travel/OpenTrips
+
+### Create a Trip
+POST http://localhost:4004/travel/Trips
+Content-Type: application/json
+
+{ "title": "New Trip", "amount": 1234.50, "currency_code": "EUR" }

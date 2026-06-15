@@ -1,0 +1,11 @@
+### List all Stocks
+GET http://localhost:4004/warehouse/Stocks
+
+### Only open Stocks
+GET http://localhost:4004/warehouse/OpenStocks
+
+### Create a Stock
+POST http://localhost:4004/warehouse/Stocks
+Content-Type: application/json
+
+{ "title": "New Stock", "amount": 1234.50, "currency_code": "EUR" }

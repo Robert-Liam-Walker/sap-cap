@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+94489843-df9f-4610-81ac-864a7121f031;14d003ee-9f82-409f-910e-251d31fbee2a;1;Item 1 of Requisition 1;6;180.00
+0830ee5d-2ad2-454f-bff9-c976f6004b37;14d003ee-9f82-409f-910e-251d31fbee2a;2;Item 2 of Requisition 1;2;305.00
+c01c2672-3eb0-40b0-bd92-bf7a0e45a419;7184ef7b-8b95-40f5-aae1-51a9b542780c;1;Item 1 of Requisition 2;4;75.00
+e855b14c-981c-47dd-846d-0222469c6dd2;7184ef7b-8b95-40f5-aae1-51a9b542780c;2;Item 2 of Requisition 2;5;115.00
+d4cbb44a-254f-4268-b5f4-0a2ae37dbc81;897ea65c-eab8-4765-9716-9e6d8180141e;1;Item 1 of Requisition 3;9;31.00
+eaaf4730-a93a-46f6-b98e-2b474722b7ed;897ea65c-eab8-4765-9716-9e6d8180141e;2;Item 2 of Requisition 3;9;145.00
+8b3f3b11-07b3-472e-9ff0-934ef798b01c;ddd39b05-a13b-48fd-a306-0acd401ea940;1;Item 1 of Requisition 4;5;304.00
+ebc90337-2d2f-49c5-b336-3ae4a94ece27;ddd39b05-a13b-48fd-a306-0acd401ea940;2;Item 2 of Requisition 4;1;69.00
+559b902c-3269-4ba0-bdbf-9e0d3cf6c81a;32ddf0c3-6abe-4763-ad69-69f55f2466b2;1;Item 1 of Requisition 5;8;495.00
+7badee87-2516-486d-8ea4-d1107b7d22d0;32ddf0c3-6abe-4763-ad69-69f55f2466b2;2;Item 2 of Requisition 5;3;210.00
+864a85de-4f0a-4211-8b75-5f2fc26bbbce;a092b397-de96-4378-8884-96bec1ac36eb;1;Item 1 of Requisition 6;2;215.00
+e62c03d8-5e3e-4099-a177-4acb0f0d8283;a092b397-de96-4378-8884-96bec1ac36eb;2;Item 2 of Requisition 6;1;444.00
+7e6f542e-e632-40d8-b381-68280a2be2aa;827921b7-407e-4cb6-b1fd-c7f3dec4b88f;1;Item 1 of Requisition 7;8;212.00
+60d7321f-2240-4723-b01a-8e84c696bbfa;827921b7-407e-4cb6-b1fd-c7f3dec4b88f;2;Item 2 of Requisition 7;4;325.00
+d39e9553-2a8d-4cdd-8572-9d9c59132234;a4fc8f39-6b0b-49f5-9d5d-9e196fdb91bc;1;Item 1 of Requisition 8;5;481.00
+7328623b-6e42-4765-ac9d-5c708632fef7;a4fc8f39-6b0b-49f5-9d5d-9e196fdb91bc;2;Item 2 of Requisition 8;5;367.00

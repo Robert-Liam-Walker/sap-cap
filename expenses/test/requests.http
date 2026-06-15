@@ -1,0 +1,11 @@
+### List all Expenses
+GET http://localhost:4004/expenses/Expenses
+
+### Only open Expenses
+GET http://localhost:4004/expenses/OpenExpenses
+
+### Create a Expense
+POST http://localhost:4004/expenses/Expenses
+Content-Type: application/json
+
+{ "title": "New Expense", "amount": 1234.50, "currency_code": "EUR" }

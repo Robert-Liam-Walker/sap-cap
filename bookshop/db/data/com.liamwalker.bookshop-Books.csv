@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+7a580eed-c7c9-4f87-a96e-54395cd1004a;Book 1;Open;3538.00;EUR;2026-11-08;Sample Book number 1 in the Bookshop domain
+2765468e-bd0e-4ef5-a555-61e7ac9c1fb1;Book 2;Submitted;1873.00;EUR;2026-10-18;Sample Book number 2 in the Bookshop domain
+5a04e127-fce3-43ef-a210-5cfc5e8fdbe4;Book 3;Approved;5813.00;EUR;2026-07-11;Sample Book number 3 in the Bookshop domain
+f4d46732-9999-41aa-819e-067b1e3e967e;Book 4;Closed;4065.00;EUR;2026-07-04;Sample Book number 4 in the Bookshop domain
+71c784cc-bed3-41b1-ab2c-88615ab0a3c2;Book 5;Open;5332.00;EUR;2026-08-31;Sample Book number 5 in the Bookshop domain
+7b5ea7f4-66af-40e0-8be5-f8a754114484;Book 6;Submitted;3395.00;EUR;2026-09-28;Sample Book number 6 in the Bookshop domain
+aadb2a32-f1c9-4dd0-b0e7-0a3527c5f75f;Book 7;Approved;6156.00;EUR;2026-09-05;Sample Book number 7 in the Bookshop domain
+bc69fb4f-04c6-4552-9484-0b75824c5f0b;Book 8;Closed;4221.00;EUR;2026-10-26;Sample Book number 8 in the Bookshop domain

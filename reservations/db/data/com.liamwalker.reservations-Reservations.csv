@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+d182ac4a-a5c0-483d-b24c-0e9b909ca9a5;Reservation 1;Open;6990.00;EUR;2026-08-25;Sample Reservation number 1 in the Reservations domain
+1a2341a7-3202-4ca7-89eb-60567c562362;Reservation 2;Submitted;2741.00;EUR;2026-07-22;Sample Reservation number 2 in the Reservations domain
+3f96d8d8-eb6d-44c1-a7e4-53584d2e98cb;Reservation 3;Approved;1245.00;EUR;2026-07-19;Sample Reservation number 3 in the Reservations domain
+9beb3367-1441-43ed-9273-82979fbd9bfd;Reservation 4;Closed;4260.00;EUR;2026-11-04;Sample Reservation number 4 in the Reservations domain
+6ea34d7e-96e9-49ce-bd50-9d4f43c0d3c0;Reservation 5;Open;2515.00;EUR;2026-08-17;Sample Reservation number 5 in the Reservations domain
+7b03e204-84b4-4b81-b89b-f9a92caabb6a;Reservation 6;Submitted;1480.00;EUR;2026-10-14;Sample Reservation number 6 in the Reservations domain
+ed57f5ba-27be-4003-97f5-890bb9d4eec1;Reservation 7;Approved;5712.00;EUR;2026-10-29;Sample Reservation number 7 in the Reservations domain
+9805abae-2ce9-4885-a344-8e0ea36a3ccc;Reservation 8;Closed;1088.00;EUR;2026-09-14;Sample Reservation number 8 in the Reservations domain

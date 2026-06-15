@@ -1,0 +1,9 @@
+ID;title;status;amount;currency_code;dueDate;description
+1e005e33-997c-4863-9610-39dd863109ce;SalesOrder 1;Open;6693.00;EUR;2026-10-16;Sample SalesOrder number 1 in the Sales domain
+ccd43b23-7426-457a-8c03-88cfcfceb3f3;SalesOrder 2;Submitted;7528.00;EUR;2026-08-10;Sample SalesOrder number 2 in the Sales domain
+901cc908-5944-43f7-b611-0aa226d32d89;SalesOrder 3;Approved;3552.00;EUR;2026-06-27;Sample SalesOrder number 3 in the Sales domain
+5543f050-2e50-432e-bb52-658a0b96d991;SalesOrder 4;Closed;7018.00;EUR;2026-09-26;Sample SalesOrder number 4 in the Sales domain
+6ca46e41-9e5d-4f93-b0b1-19cef35d4dcb;SalesOrder 5;Open;1052.00;EUR;2026-11-23;Sample SalesOrder number 5 in the Sales domain
+54194691-e2d2-4a74-9ed8-ffaf9f5e19cd;SalesOrder 6;Submitted;8893.00;EUR;2026-11-14;Sample SalesOrder number 6 in the Sales domain
+4db501c4-35fc-44de-8f00-4fc4348a6a82;SalesOrder 7;Approved;726.00;EUR;2026-07-11;Sample SalesOrder number 7 in the Sales domain
+b8b9bc47-ca0a-438a-afd9-8d47959d2be3;SalesOrder 8;Closed;5530.00;EUR;2026-07-22;Sample SalesOrder number 8 in the Sales domain

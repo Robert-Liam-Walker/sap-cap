@@ -1,0 +1,17 @@
+ID;parent_ID;position;name;quantity;price
+c3b4bf56-0bec-494e-a958-00c9591a264a;82c02d8c-43ec-41bc-b2a0-74becd581258;1;Item 1 of Subscription 1;1;345.00
+61ee2dfb-5e98-48aa-a87d-373dbd316c89;82c02d8c-43ec-41bc-b2a0-74becd581258;2;Item 2 of Subscription 1;2;67.00
+da8ab3ae-4a8c-4d2a-aa5b-7e657ec1f366;f5706a43-80fc-48fb-8515-d1cd62535d9a;1;Item 1 of Subscription 2;3;400.00
+caba7a42-8832-4172-8763-f6d506c75ac5;f5706a43-80fc-48fb-8515-d1cd62535d9a;2;Item 2 of Subscription 2;6;275.00
+baa029f1-6d14-4225-b0c7-d3a47010d4dc;5aeb6d40-ab1e-4b05-b38d-040a06f1cb46;1;Item 1 of Subscription 3;9;11.00
+d6483ac5-2b7f-4faf-b171-0f1e543d673d;5aeb6d40-ab1e-4b05-b38d-040a06f1cb46;2;Item 2 of Subscription 3;3;450.00
+07cea445-a3e1-46ec-849f-91f3bcfac0a4;50d616c5-40e0-4bf8-9617-0ebc86c5e077;1;Item 1 of Subscription 4;7;287.00
+47afb61e-ed2a-4f17-b93e-769eebf70419;50d616c5-40e0-4bf8-9617-0ebc86c5e077;2;Item 2 of Subscription 4;5;161.00
+81586aa2-e41f-4132-a5d0-e66697ae0781;6fd55c86-1ba0-48c3-a83e-564f5f8b21d8;1;Item 1 of Subscription 5;9;419.00
+50511543-6f4a-4e26-b55b-3ab31826a9d7;6fd55c86-1ba0-48c3-a83e-564f5f8b21d8;2;Item 2 of Subscription 5;9;301.00
+208c3b24-c35d-4252-b8d5-165740eab19c;f9cf1d67-b35c-4446-beb7-4fd43fd07213;1;Item 1 of Subscription 6;2;400.00
+fde75b4f-5d95-4e4b-b1de-e4c576d62db6;f9cf1d67-b35c-4446-beb7-4fd43fd07213;2;Item 2 of Subscription 6;3;308.00
+16aa2274-626e-49a1-b56f-012961e56415;afca2ed9-ccd6-4705-856e-adfa1a959adf;1;Item 1 of Subscription 7;5;190.00
+200dc48e-bb7d-4322-993c-8340de3af743;afca2ed9-ccd6-4705-856e-adfa1a959adf;2;Item 2 of Subscription 7;7;286.00
+8bf79f66-8af7-4e52-815f-6a006b56c85e;b1da662b-71d7-4c78-ba3d-65cda6a61aaf;1;Item 1 of Subscription 8;2;342.00
+a82a90fd-2a42-4cf1-8bd6-ae41f6db66da;b1da662b-71d7-4c78-ba3d-65cda6a61aaf;2;Item 2 of Subscription 8;2;383.00
